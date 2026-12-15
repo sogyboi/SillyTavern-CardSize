@@ -1,0 +1,11 @@
+{
+  "display_name": "Card Size",
+  "loading_order": 100,
+  "requires": [],
+  "optional": [],
+  "js": "index.js",
+  "css": "style.css",
+  "author": "sogyboi",
+  "version": "1.0.0",
+  "homePage": "https://github.com/sogyboi/SillyTavern-CardSize"
+}

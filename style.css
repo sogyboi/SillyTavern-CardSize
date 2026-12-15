@@ -1,0 +1,19 @@
+#card-size-summary {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: .5em;
+    padding: 0 .45em;
+    font-size: .85em;
+    font-variant-numeric: tabular-nums;
+}
+#card-size-summary button { width: auto; font-size: inherit; padding: .35em .7em; }
+.card-file-size {
+    display: inline-block;
+    margin-inline-start: .5em;
+    white-space: nowrap;
+    opacity: .8;
+    font-size: .75em;
+    font-weight: normal;
+    font-variant-numeric: tabular-nums;
+}
